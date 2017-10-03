@@ -28,7 +28,7 @@ Persona se distingue par le fait de favoriser lors d’une première phase les r
 
 ## Maquette visuelle
 
-![Maquette visuelle de Persona](https://i.imgur.com/S6DHoNB.png)
+![Maquette visuelle de Persona](https://user-images.githubusercontent.com/18551560/31130885-e97b7b4e-a858-11e7-8f95-d661f53ec8b6.png)
 
 ## Fonctionnalités
 ### Général
