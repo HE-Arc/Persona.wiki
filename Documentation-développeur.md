@@ -18,3 +18,6 @@ Il faut encore ajouter la commande _php.exe_ au _Path_. Pour cela commencez par 
 
 ## Installation de Composer
 [Téléchargez Composer](https://getcomposer.org/download/), lancez l’installeur et suivez les instructions d'installation. Comme nous avons ajouté la commande _php.exe_ au _Path_ l'installeur devrait proposé automatiquement l'utilisation de celle-ci. Si ce n'est pas le cas "browsez" jusqu'à la commande localisé dans le chapitre précédant. L'installeur ajout la commande _composer_ de lui même dans le _Path_.
+
+## Installation de Laravel via composer
+Maintenant que tous les outils sont installés et utilisables nous pouvons créer notre premier projet _Laravel_. Pour cela cliquez sur l'icon _WampServer_ puis sur le dossier _www_. 
