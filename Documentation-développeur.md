@@ -9,6 +9,8 @@ L'installation de _Laravel_ n'est pas trivial et demande un certain nombre d'ét
 
 Une fois l'installation il faut changer les paramètres afin d'utiliser la dernière version de _PHP_ et _MySQL_. Puis cela cliqué sur l'icon _WampServer_ et naviguez comme illustré sur l'exemple ci-dessous afin de choisir la version la plus récente.
 
+Si d'autres configurations vous on échappés tel que le navigateur ou l'éditeur par défaut il est possible de modifier le fichier _wampmanager.conf_ à la racine du dossier _wamp_.
+
 ![illustration du choix de la version php](https://user-images.githubusercontent.com/26296277/33134004-db4ce716-cf9e-11e7-963b-9ebebded7229.png)
 
 Faite de même avec _MySQL_.
