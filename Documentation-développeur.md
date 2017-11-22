@@ -21,6 +21,9 @@ Il faut encore ajouter la commande _php.exe_ au _Path_. Pour cela commencez par 
 ## Installation de Composer
 [Téléchargez Composer](https://getcomposer.org/download/), lancez l’installeur et suivez les instructions d'installation. Comme nous avons ajouté la commande _php.exe_ au _Path_ l'installeur devrait proposé automatiquement l'utilisation de celle-ci. Si ce n'est pas le cas "browsez" jusqu'à la commande localisé dans le chapitre précédant. L'installeur ajout la commande _composer_ de lui même dans le _Path_.
 
+## Installation git
+[Téléchargez Git](https://git-for-windows.github.io/) et suivez les instructions d'installation. Choisissez l'option "use Git from Windows Commande Prompt" afin que l'installeur ajout la commande _git_ au _Path_ de lui même.
+
 ## Installation de Laravel via composer
 Maintenant que tous les outils sont installés et utilisables nous pouvons créer notre premier projet _Laravel_. Pour cela cliquez sur l'icon _WampServer_ puis sur le dossier _www_. Une fois dans le dossier faite _SHIFT + Clic droit_ et cliquez sur "Ouvrir une fenêtre de commande ici". Dans cette fenêtre tapez la commande suivante:
 > composer create-project --prefer-dist laravel/laravel blog
