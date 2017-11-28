@@ -93,7 +93,7 @@ Créez une nouvelle base de données en choisissant l'une des manières ci-desso
 
 Il faut d'abord s'assurer d'avoir la commande _mysql_ dans le _Path_. Si ce n'est pas le cas, localisez la commande et ajoutez le chemin dans la variable d'environnement. Une fois ceci fait lancer la commande ci-dessous.
 
->`mysql -uroot -p`
+>`mysql -u root -p`
 
 <span style="color:grey">
 <b>Note:</b> le mot de passe par défaut est vide ("").
@@ -135,6 +135,7 @@ Celle-ci permet de créer toutes les tables dans la base de données selon les m
 Ouvrez une invite de commande à la racine du projet _Persona_ et lancez l'installation des dépendances.
 
 >`npm install`
+>`npm install --save-dev laravel-echo pusher-js`
 
 Puis une fois terminé lancez la commande ci-dessous.
 
