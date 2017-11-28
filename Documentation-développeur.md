@@ -41,18 +41,21 @@ Maintenant que _Laravel_ est fonctionnel, nous pouvons cloner puis configurer le
 ## Clonage du Git
 
 Il faut tout d'abord cloner le projet _Persona_ sur sa machine depuis le git. Pour cela il existe deux manières de procéder.
+<hr/>
 
 **Git bash**
 
 Ouvrir une invite de commande git dans le dossier ou vous voulez cloner le git en faisant un _clic droit_. Ensuite, lancez la commande suivante.
 
 > `git clone https://github.com/HE-Arc/Persona.git`
+<hr/>
 
 **GitHub Desktop**
 
 Ouvrir _GitHub Desktop_ et ajouter un _dépôt (repository)_ en choisissant l'option _clone repository_. Entrez ensuite le lien (https://github.com/HE-Arc/Persona.git) du _dépôt Git_ et le dossier de destination dans l'onglet _URL_.
 
 Le projet est maintenant cloné, mais il faut encore mettre à jour les dépendances en utilisant _composer_.
+<hr/>
 
 > `composer install`
 
@@ -78,8 +81,52 @@ Ensuite ouvrez le fichier _.env_ avec par exemple _Notepad++_ afin de le modifie
 https://user-images.githubusercontent.com/26296277/33323687-95330c84-d44d-11e7-84a8-6e7fe12cc527.JPG)
 
 <span style="color:grey">
-<b>Note:</b> les champs renseignés par des étoiles doivent être rempli par vos données, celles-ci étant sensibles.
+<b>Note:</b> les champs renseignés par des étoiles doivent être rempli par vos données, celles-ci étant sensibles. Les valeurs des autres champs peuvent également changer selon vos données. Par exemple le nom de la base de données peut varier.
 </span>
+
+## Base de données
+
+Créez une nouvelle base de données en choisissant l'une des manières ci-dessous.
+<hr/>
+
+**invite de commande Windows**
+
+Il faut d'abord s'assurer d'avoir la commande _mysql_ dans le _Path_. Si ce n'est pas le cas, localisez la commande et ajoutez le chemin dans la variable d'environnement. Une fois ceci fait lancer la commande ci-dessous.
+
+>`mysql -uroot -p`
+
+<span style="color:grey">
+<b>Note:</b> le mot de passe par défaut est vide ("").
+</span>
+<p></p>
+
+Vous pouvez ensuite créer une nouvelle base de données.
+
+>`create database <nom de la table>`
+
+<span style="color:grey">
+<b>Note:</b> le nom de la base de données dans le fichier _.env_ doit correspondre à celui donné à la commande _create database_.
+</span>
+<p></p>
+<hr/>
+
+**phpMyAdmin**
+
+Un autre moyen de créer une base de données de manière graphique est d'utiliser _phpMyAdmin_. Pour cela:
+
+- Accédez à l'icône _Wamp_ et cliquez sur _phpMyAdmin_.
+- Cliquez sur "Nouvelle base de données".
+- Donnez un nom à celle-ci et choisissez "utf8mb4_general_ci" comme entrelacement.
+
+![exemple de création d'une nouvelle base de données](https://user-images.githubusercontent.com/26296277/33328875-71d724a6-d45b-11e7-970f-70c97784dd74.JPG)
+
+<hr/>
+
+Une fois la base de données créée, retournez dans l'invite de commande Windows et après avoir quitté la commande _mysql_ lancez la commande suivante.
+
+>`php artisan migrate`
+
+Celle-ci permet de créer toutes les tables dans la base de données selon les modèles existant dans votre projet.
 
 ## Installation de Node.js
 
