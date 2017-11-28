@@ -135,6 +135,7 @@ Celle-ci permet de créer toutes les tables dans la base de données selon les m
 Ouvrez une invite de commande à la racine du projet _Persona_ et lancez l'installation des dépendances.
 
 >`npm install`
+
 >`npm install --save-dev laravel-echo pusher-js`
 
 Puis une fois terminé lancez la commande ci-dessous.
