@@ -18,7 +18,7 @@ La première va automatiquement créer les _controllers_, les _views_ et les _ro
 
 Nous avons gardé ce système offert par _Laravel_ afin de nous faciliter la tâche et de gagner du temps.
 
-## Formulaires d'enregistrement et d'édition d'un profile
+## Formulaires d'inscription et d'édition d'un profile
 
 Les formulaires d'inscription et d'édition d'un profil sont très proches. Cependant ils varient légèrement comme le montre la capture. Ceci est dû au fait que nous ne voulions pas avoir un formulaire d'inscription demandant trop d'informations. Cependant suite à une inscription il est possible de compléter son profil un peu à l'idée de _Facebook_.
 
@@ -66,7 +66,7 @@ public function rules()
     {
         $user = Auth::user();
 
-        // Règles de base pour l'enregistrement et l'édition
+        // Règles de base pour l'inscription et l'édition
         $rules = [
             'lastname' => 'required|string|max:255',
             'firstname' => 'required|string|max:255',
@@ -126,7 +126,7 @@ chart.draw(data_personality, options_personality);
 
 ## Qualités
 
-Les qualités d'un utilisateur servent à personnaliser son profil. Elles sont uniquement disponibles lors de l'édition du profil d'un utilisateur après enregistrement.  
+Les qualités d'un utilisateur servent à personnaliser son profil. Elles sont uniquement disponibles lors de l'édition du profil d'un utilisateur après inscription.  
 
 La relation dans la base de données entre la table des utilisateurs et des qualités est de type _many to many_. Mais en utilisant correctement _Laravel_ il est simple de trouver toutes les qualités d'un utilisateur ou à l'inverse tous les utilisateurs possédant une qualité. Mais cette partie est expliquée dans un autre document.
 
