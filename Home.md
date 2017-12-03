@@ -10,3 +10,4 @@ Bienvenue sur le wiki de Persona, un réseau social basé sur les types de perso
 * [[Modèle relationnel (avec Eloquent)|Modèle relationnel (avec Eloquent)]]
 * [[Routes|Routes]]
 * [[Vues et Layouts|Vues et Layouts]]
+* [[Déploiement|Déploiement]]
