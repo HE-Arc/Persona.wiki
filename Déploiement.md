@@ -5,3 +5,5 @@ Le processus de déploiement de son application peut paraître déroutant au pre
 # Version peu élégante
 
 # Version plus élégante
+- plus robuste (taches dans stories)
+- no downtime
