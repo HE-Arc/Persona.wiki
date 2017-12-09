@@ -2,8 +2,8 @@ Le processus de déploiement de son application peut paraître déroutant au pre
 
 # Prérequis généraux
 
-# Version peu élégante
+# Déploiement manuel
 
-# Version plus élégante
+# Déploiement avec Laravel Envoy
 - plus robuste (taches dans stories)
 - no downtime
