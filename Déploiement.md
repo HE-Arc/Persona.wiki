@@ -102,11 +102,27 @@ Pour mettre à jour le serveur après des modifications concluantes pushées sur
 
 Il est aussi possible de semi-automatiser le processus de mise à jour avec un script bash basique comme celui-ci :
 
-    #!/bin/bash
-    set -xe
-    cd www/Persona
-    git pull
+```bash
+#!/bin/bash
+set -xe
+cd www/Persona
+git pull
+```
 
 Puis lancez le fichier par SSL au serveur avec la commande :
 
     ssh mon-serveur < update.sh
+
+# Déploiement avec Laravel Envoy
+
+Si la méthode manuelle vous semble fastidieuse, vous pouvez automatiser pas mal de tâches avec Laravel Envoy. Cette technologie permet de créer plusieurs tâches imbriquées (ce qui permet de différencier un déploiement initial d'un déploiement de mise à jour) et peut éviter de rendre le site inaccessible pensant le déploiement d'une mise à jour.
+
+Pour ce faire :
+
+1. Installez Envoy en utilisant Composer:
+	`composer global require laravel/envoy`
+2. Ajoutez envoy au Path, sous Windows:
+	`C:\Users\myname\AppData\Roaming\Composer\vendor\bin`
+3. Créez puis modifiez un fichier `Envoy.blade.php` à la racine du projet.
+
+Pour plus d'informations, visitez [la documentation officielle](https://laravel.com/docs/5.5/envoy) et [ce fichier tout préparé](https://github.com/papertank/envoy-deploy).
