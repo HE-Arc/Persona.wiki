@@ -124,5 +124,6 @@ Pour ce faire :
 2. Ajoutez envoy au Path, sous Windows:
 	`C:\Users\myname\AppData\Roaming\Composer\vendor\bin`
 3. Créez puis modifiez un fichier `Envoy.blade.php` à la racine du projet.
+4. Exécutez la commande : `envoy run mytask`
 
 Pour plus d'informations, visitez [la documentation officielle](https://laravel.com/docs/5.5/envoy) et [ce fichier tout préparé](https://github.com/papertank/envoy-deploy).
