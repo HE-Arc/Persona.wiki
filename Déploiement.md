@@ -115,13 +115,13 @@ Puis lancez le fichier par SSH au serveur avec la commande :
 
 # Déploiement avec Laravel Envoy
 
-Si la méthode manuelle vous semble fastidieuse, vous pouvez automatiser pas mal de tâches avec Laravel Envoy. Cette technologie permet de créer plusieurs tâches imbriquées (ce qui permet de différencier un déploiement initial d'un déploiement de mise à jour) et peut éviter de rendre le site inaccessible pensant le déploiement d'une mise à jour. Cependant, elle demande d'avoir au accès au serveur (Linux ou Mac seulement) par SSH.
+Si la méthode manuelle vous semble fastidieuse, vous pouvez automatiser pas mal de tâches avec Laravel Envoy. Cette technologie permet de créer plusieurs tâches imbriquées (ce qui permet de différencier un déploiement initial d'un déploiement de mise à jour) et peut éviter de rendre le site inaccessible pensant le déploiement d'une mise à jour. Cependant, elle demande d'avoir un accès au serveur (Linux ou Mac seulement) par SSH.
 
 Pour ce faire :
 
-1. Installez Envoy en utilisant Composer:
+1. Installez Envoy en utilisant Composer :
 	`composer global require laravel/envoy`
-2. Ajoutez envoy au Path, sous Windows:
+2. Ajoutez envoy au Path, sous Windows :
 	`C:\Users\myname\AppData\Roaming\Composer\vendor\bin`
 3. Créez puis modifiez un fichier `Envoy.blade.php` à la racine du projet.
 4. Exécutez la commande : `envoy run mytask`
