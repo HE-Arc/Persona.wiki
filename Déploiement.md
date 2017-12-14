@@ -61,7 +61,7 @@ La base de données est spécifiée dans le fichier se trouvant dans le dossier 
     ],
     // ...
 
-Si votre site est sécurisé (en HTTPS), il vous faudra modifier les paramètres Pusher du fichier `app.js`, notamment la variable `encrypted: true`.
+Si votre site est sécurisé (en HTTPS), il vous faudra modifier les paramètres Pusher du fichier `app.js`, notamment la variable `encrypted: true`. La même chose peut être réalisée dans le fichier `config/broadcasting.php`.
 
 ### Configuration Nginx
 
