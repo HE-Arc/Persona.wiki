@@ -42,7 +42,7 @@ Renommez le fichier d'environnement d'exemple et générez une clé :
 
 Il est temps de modifier quelques fichiers à la main !
 
-Tout d'abord, il nous faut changer quelques variables dans le fichier `.env` fraîchement créé. On peut notamment penser à `APP_NAME` et à `APP_ENV`, cette dernière peut être passée en `production`.
+Tout d'abord, il nous faut changer quelques variables dans le fichier `.env` fraîchement créé. On peut notamment penser à `APP_NAME` et à `APP_ENV`, cette dernière peut être passée en `production`. Renseignez ici aussi les identifiants Pusher en complétant les variables `PUSHER_APP_ID`, `PUSHER_APP_KEY` et `PUSHER_APP_SECRET`.
 
 La base de données est spécifiée dans le fichier se trouvant dans le dossier `config/database.php`, on ne passe donc pas par le fichier `.env` pour renseigner l'accès à la base de données. Dans ce fichier, ajoutez :
 
